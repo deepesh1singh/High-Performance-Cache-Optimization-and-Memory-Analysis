@@ -1,0 +1,404 @@
+# Results for N = 1024, B = 32
+matmul_naive_1024.c:23:27: optimized: loop vectorized using 32 byte vectors
+matmul_blocking_1024.c:29:44: optimized: loop vectorized using 32 byte vectors
+# Naive results (-O0)
+Naive matrix multiplication time: 6.085008 seconds
+Ignore: C[0][0] = 255.670366
+
+Performance counter stats for './naive_O0':
+
+     1,371,037,623      cpu_atom/cache-references/u                                             (0.40%)
+     1,005,858,391      cpu_core/cache-references/u                                             (99.60%)
+        14,819,602      cpu_atom/cache-misses/u                                                 (0.40%)
+        37,861,604      cpu_core/cache-misses/u                                                 (99.60%)
+
+       6.103294411 seconds time elapsed
+
+       6.072857000 seconds user
+       0.006830000 seconds sys
+
+
+# Naive results (-O3)
+Naive matrix multiplication time: 1.345652 seconds
+Ignore: C[0][0] = 255.670366
+
+Performance counter stats for './naive_O3':
+
+           440,394      cpu_atom/cache-references/u                                             (1.70%)
+       273,742,545      cpu_core/cache-references/u                                             (98.30%)
+           148,957      cpu_atom/cache-misses/u                                                 (1.70%)
+         7,274,331      cpu_core/cache-misses/u                                                 (98.30%)
+
+       1.372927736 seconds time elapsed
+
+       1.352937000 seconds user
+       0.010882000 seconds sys
+
+
+# Blocking results (-O0)
+Blocked matrix multiplication time: 1.843851 seconds
+Ignore: C[0][0] = 255.670366
+
+Performance counter stats for './blocking_O0':
+
+         3,863,085      cpu_atom/cache-references/u                                             (1.76%)
+         6,432,179      cpu_core/cache-references/u                                             (98.24%)
+         1,536,777      cpu_atom/cache-misses/u                                                 (1.76%)
+         1,719,774      cpu_core/cache-misses/u                                                 (98.24%)
+
+       1.867989929 seconds time elapsed
+
+       1.854039000 seconds user
+       0.008929000 seconds sys
+
+
+# Blocking results (-O3)
+Blocked matrix multiplication time: 0.131450 seconds
+Ignore: C[0][0] = 255.670366
+
+ Performance counter stats for './blocking_O3':
+
+           225,567      cpu_atom/cache-references/u                                             (2.42%)
+         5,642,841      cpu_core/cache-references/u                                             (97.58%)
+            88,680      cpu_atom/cache-misses/u                                                 (2.42%)
+           789,912      cpu_core/cache-misses/u                                                 (97.58%)
+
+       0.153121482 seconds time elapsed
+
+       0.139095000 seconds user
+       0.011888000 seconds sys
+
+
+# Results for N = 2048, B = 32
+matmul_naive_2048.c:23:27: optimized: loop vectorized using 32 byte vectors
+matmul_blocking_2048.c:29:44: optimized: loop vectorized using 32 byte vectors
+# Naive results (-O0)
+Naive matrix multiplication time: 115.781828 seconds
+Ignore: C[0][0] = 519.572357
+
+ Performance counter stats for './naive_O0':
+
+    18,060,391,945      cpu_atom/cache-references/u                                             (1.45%)
+     8,500,743,729      cpu_core/cache-references/u                                             (98.55%)
+    14,646,456,097      cpu_atom/cache-misses/u                                                 (1.45%)
+     7,162,817,095      cpu_core/cache-misses/u                                                 (98.55%)
+
+     115.857448197 seconds time elapsed
+
+     115.445232000 seconds user
+       0.045513000 seconds sys
+
+
+# Naive results (-O3)
+Naive matrix multiplication time: 26.486341 seconds
+Ignore: C[0][0] = 519.572357
+
+ Performance counter stats for './naive_O3':
+
+     3,301,299,086      cpu_atom/cache-references/u                                             (0.88%)
+     2,119,289,995      cpu_core/cache-references/u                                             (99.12%)
+     2,891,196,094      cpu_atom/cache-misses/u                                                 (0.88%)
+     1,755,568,262      cpu_core/cache-misses/u                                                 (99.12%)
+
+      26.557370328 seconds time elapsed
+
+      26.424198000 seconds user
+       0.032612000 seconds sys
+
+
+# Blocking results (-O0)
+Blocked matrix multiplication time: 14.413610 seconds
+Ignore: C[0][0] = 519.572357
+
+ Performance counter stats for './blocking_O0':
+
+        40,353,710      cpu_atom/cache-references/u                                             (0.21%)
+       103,649,013      cpu_core/cache-references/u                                             (99.79%)
+        13,789,229      cpu_atom/cache-misses/u                                                 (0.21%)
+        15,073,099      cpu_core/cache-misses/u                                                 (99.79%)
+
+      14.491956631 seconds time elapsed
+
+      14.397571000 seconds user
+       0.034447000 seconds sys
+
+
+# Blocking results (-O3)
+Blocked matrix multiplication time: 1.196887 seconds
+Ignore: C[0][0] = 519.572357
+
+ Performance counter stats for './blocking_O3':
+
+        23,294,855      cpu_atom/cache-references/u                                             (0.51%)
+        64,221,454      cpu_core/cache-references/u                                             (99.49%)
+         8,748,622      cpu_atom/cache-misses/u                                                 (0.51%)
+        13,246,605      cpu_core/cache-misses/u                                                 (99.49%)
+
+       1.276015502 seconds time elapsed
+
+       1.231953000 seconds user
+       0.035824000 seconds sys
+
+
+# Results for N = 4096, B = 32
+matmul_naive_4096.c:23:27: optimized: loop vectorized using 32 byte vectors
+matmul_blocking_4096.c:29:44: optimized: loop vectorized using 32 byte vectors
+# Naive results (-O0)
+# Naive results (-O3)
+Naive matrix multiplication time: 254.266649 seconds
+Ignore: C[0][0] = 1042.708464
+
+ Performance counter stats for './naive_O3':
+
+    51,150,102,609      cpu_atom/cache-references/u                                             (0.19%)
+    17,300,625,820      cpu_core/cache-references/u                                             (99.81%)
+    45,192,497,941      cpu_atom/cache-misses/u                                                 (0.19%)
+    16,471,797,672      cpu_core/cache-misses/u                                                 (99.81%)
+
+     254.532089373 seconds time elapsed
+
+     253.622788000 seconds user
+       0.136112000 seconds sys
+
+
+# Blocking results (-O0)
+Naive matrix multiplication time: 971.709354 seconds
+Ignore: C[0][0] = 1042.708464
+
+ Performance counter stats for './naive_O0':
+
+   217,480,922,056      cpu_atom/cache-references/u                                             (0.17%)
+    70,387,670,948      cpu_core/cache-references/u                                             (99.83%)
+   157,596,568,909      cpu_atom/cache-misses/u                                                 (0.17%)
+    56,082,568,667      cpu_core/cache-misses/u                                                 (99.83%)
+
+     972.012340216 seconds time elapsed
+
+     969.158212000 seconds user
+       0.210240000 seconds sys
+
+
+# Naive results (-O3)
+Blocked matrix multiplication time: 112.237734 seconds
+Ignore: C[0][0] = 1042.708464
+
+ Performance counter stats for './blocking_O0':
+
+       555,497,034      cpu_atom/cache-references/u                                             (0.26%)
+     1,866,104,054      cpu_core/cache-references/u                                             (99.74%)
+       189,109,276      cpu_atom/cache-misses/u                                                 (0.26%)
+       165,794,505      cpu_core/cache-misses/u                                                 (99.74%)
+
+     112.535479381 seconds time elapsed
+
+     111.983252000 seconds user
+       0.146116000 seconds sys
+
+
+# Blocking results (-O3)
+Blocked matrix multiplication time: 12.928162 seconds
+Ignore: C[0][0] = 1042.708464
+
+ Performance counter stats for './blocking_O3':
+
+        57,070,210      cpu_atom/cache-references/u                                             (0.05%)
+     1,068,285,141      cpu_core/cache-references/u                                             (99.95%)
+        21,940,766      cpu_atom/cache-misses/u                                                 (0.05%)
+       156,097,627      cpu_core/cache-misses/u                                                 (99.95%)
+
+      13.244890310 seconds time elapsed
+
+      13.004317000 seconds user
+       0.140812000 seconds sys
+
+
+# Results for N = 8192, B = 32
+matmul_naive_8192.c:23:27: optimized: loop vectorized using 32 byte vectors
+matmul_blocking_8192.c:29:44: optimized: loop vectorized using 32 byte vectors
+# Naive results (-O0)
+Naive matrix multiplication time: 258.332914 seconds
+Ignore: C[0][0] = 1042.708464
+
+ Performance counter stats for './naive_O3':
+
+    44,553,629,006      cpu_atom/cache-references/u                                             (0.01%)
+    17,501,017,348      cpu_core/cache-references/u                                             (99.99%)
+    36,411,540,117      cpu_atom/cache-misses/u                                                 (0.01%)
+    16,033,293,566      cpu_core/cache-misses/u                                                 (99.99%)
+
+     258.629647669 seconds time elapsed
+
+     257.786236000 seconds user
+       0.123468000 seconds sys
+
+
+# Blocking results (-O0)
+Blocked matrix multiplication time: 1462.857667 seconds
+Ignore: C[0][0] = 2073.767056
+
+ Performance counter stats for './blocking_O0':
+
+    17,218,263,971      cpu_atom/cache-references/u                                             (0.12%)
+   236,952,323,179      cpu_core/cache-references/u                                             (99.88%)
+     2,492,840,498      cpu_atom/cache-misses/u                                                 (0.12%)
+    15,835,180,989      cpu_core/cache-misses/u                                                 (99.88%)
+
+    1464.076433370 seconds time elapsed
+
+    1459.431024000 seconds user
+       0.522742000 seconds sys
+
+
+# Blocking results (-O3)
+Blocked matrix multiplication time: 308.011030 seconds
+Ignore: C[0][0] = 2073.767056
+
+ Performance counter stats for './blocking_O3':
+
+    11,731,422,177      cpu_atom/cache-references/u                                             (0.01%)
+   103,486,016,622      cpu_core/cache-references/u                                             (99.99%)
+     2,382,008,891      cpu_atom/cache-misses/u                                                 (0.01%)
+     5,709,640,179      cpu_core/cache-misses/u                                                 (99.99%)
+
+     309.137869249 seconds time elapsed
+
+     307.772453000 seconds user
+       0.451324000 seconds sys
+
+
+# Results for N = 8192, B = 32
+matmul_naive_8192.c:23:27: optimized: loop vectorized using 32 byte vectors
+matmul_blocking_8192.c:29:44: optimized: loop vectorized using 32 byte vectors
+# Naive results (-O0)
+Naive matrix multiplication time: 8424.307016 seconds
+Ignore: C[0][0] = 2073.767056
+
+ Performance counter stats for './naive_O0':
+
+ 1,488,044,720,684      cpu_atom/cache-references/u                                             (0.14%)
+   772,685,877,026      cpu_core/cache-references/u                                             (99.86%)
+ 1,411,043,321,258      cpu_atom/cache-misses/u                                                 (0.14%)
+   536,885,985,220      cpu_core/cache-misses/u                                                 (99.86%)
+
+    8425.575360712 seconds time elapsed
+
+    8400.392074000 seconds user
+       1.133648000 seconds sys
+
+
+# Naive results (-O3)
+Naive matrix multiplication time: 8166.938830 seconds
+Ignore: C[0][0] = 2073.767056
+
+ Performance counter stats for './naive_O0':
+
+ 1,475,767,635,845      cpu_atom/cache-references/u                                             (0.08%)
+   768,654,578,812      cpu_core/cache-references/u                                             (99.92%)
+ 1,345,164,570,066      cpu_atom/cache-misses/u                                                 (0.08%)
+   530,379,139,898      cpu_core/cache-misses/u                                                 (99.92%)
+
+    8168.116221115 seconds time elapsed
+
+    8145.555373000 seconds user
+       0.813174000 seconds sys
+
+
+# Naive results (-O3)
+Naive matrix multiplication time: 2124.260055 seconds
+Ignore: C[0][0] = 2073.767056
+
+ Performance counter stats for './naive_O3':
+
+   311,296,037,149      cpu_atom/cache-references/u                                             (0.21%)
+   200,907,212,377      cpu_core/cache-references/u                                             (99.79%)
+   271,268,971,400      cpu_atom/cache-misses/u                                                 (0.21%)
+   136,157,780,356      cpu_core/cache-misses/u                                                 (99.79%)
+
+    2125.376111881 seconds time elapsed
+
+    2117.851946000 seconds user
+       0.681006000 seconds sys
+
+
+# Blocking results (-O0)
+Blocked matrix multiplication time: 1483.072932 seconds
+Ignore: C[0][0] = 2073.767056
+
+ Performance counter stats for './blocking_O0':
+
+    41,534,160,414      cpu_atom/cache-references/u                                             (0.02%)
+   198,760,044,248      cpu_core/cache-references/u                                             (99.98%)
+     3,777,628,840      cpu_atom/cache-misses/u                                                 (0.02%)
+    13,725,079,116      cpu_core/cache-misses/u                                                 (99.98%)
+
+    1484.344694141 seconds time elapsed
+
+    1479.880114000 seconds user
+       0.497926000 seconds sys
+
+
+# Blocking results (-O3)
+Blocked matrix multiplication time: 295.741460 seconds
+Ignore: C[0][0] = 2073.767056
+
+ Performance counter stats for './blocking_O3':
+
+    11,536,563,842      cpu_atom/cache-references/u                                             (0.03%)
+    91,428,284,092      cpu_core/cache-references/u                                             (99.97%)
+     2,136,232,684      cpu_atom/cache-misses/u                                                 (0.03%)
+     5,144,504,713      cpu_core/cache-misses/u                                                 (99.97%)
+
+     296.898987585 seconds time elapsed
+
+     295.524462000 seconds user
+       0.454098000 seconds sys
+
+
+Naive matrix multiplication time: 2299.173100 seconds
+Ignore: C[0][0] = 2073.767056
+
+ Performance counter stats for './naive_O3':
+
+   310,768,680,547      cpu_atom/cache-references/u                                             (0.23%)
+   169,998,987,750      cpu_core/cache-references/u                                             (99.77%)
+   275,410,106,187      cpu_atom/cache-misses/u                                                 (0.23%)
+   135,480,713,140      cpu_core/cache-misses/u                                                 (99.77%)
+
+    2300.274238369 seconds time elapsed
+
+    2290.932787000 seconds user
+       0.737640000 seconds sys
+
+
+# Blocking results (-O0)
+Blocked matrix multiplication time: 941.105149 seconds
+Ignore: C[0][0] = 2073.767056
+
+ Performance counter stats for './blocking_O0':
+
+    15,884,759,496      cpu_atom/cache-references/u                                             (0.04%)
+   194,996,469,081      cpu_core/cache-references/u                                             (99.96%)
+     1,920,721,326      cpu_atom/cache-misses/u                                                 (0.04%)
+    11,184,213,954      cpu_core/cache-misses/u                                                 (99.96%)
+
+     942.162074766 seconds time elapsed
+
+     940.250169000 seconds user
+       0.396862000 seconds sys
+
+
+# Blocking results (-O3)
+Blocked matrix multiplication time: 148.330986 seconds
+Ignore: C[0][0] = 2073.767056
+
+ Performance counter stats for './blocking_O3':
+
+     6,719,829,455      cpu_atom/cache-references/u                                             (0.00%)
+    82,769,949,510      cpu_core/cache-references/u                                             (100.00%)
+     2,092,248,305      cpu_atom/cache-misses/u                                                 (0.00%)
+     3,981,766,878      cpu_core/cache-misses/u                                                 (100.00%)
+
+     149.257482457 seconds time elapsed
+
+     148.512525000 seconds user
+       0.391970000 seconds sys

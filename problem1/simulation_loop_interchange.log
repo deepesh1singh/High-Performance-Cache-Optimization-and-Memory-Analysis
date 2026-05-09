@@ -1,0 +1,280 @@
+# Results for N = 1024
+row_major_1024.c:21:27: optimized: loop vectorized using 32 byte vectors
+# Column major results (-O0)
+Column-major traversal time: 0.003465 seconds
+Ignore: 524415.998540
+
+ Performance counter stats for './cmajor_O0':
+
+           939,611      cpu_atom/cache-references/                                              (1.32%)
+         1,227,717      cpu_core/cache-references/                                              (98.68%)
+           348,746      cpu_atom/cache-misses/                                                  (1.32%)
+           279,844      cpu_core/cache-misses/                                                  (98.68%)
+
+       0.010431132 seconds time elapsed
+
+       0.007205000 seconds user
+       0.003087000 seconds sys
+
+
+# Column major results (-O3)
+Column-major traversal time: 0.004725 seconds
+Ignore: 524415.998540
+
+ Performance counter stats for './cmajor_O3':
+
+           565,908      cpu_atom/cache-references/                                              (6.04%)
+         1,238,867      cpu_core/cache-references/                                              (93.96%)
+           319,333      cpu_atom/cache-misses/                                                  (6.04%)
+           464,840      cpu_core/cache-misses/                                                  (93.96%)
+
+       0.011412283 seconds time elapsed
+
+       0.011436000 seconds user
+       0.000000000 seconds sys
+
+
+# Row major results (-O0)
+Row-major traversal time: 0.001920 seconds
+Ignore: 524415.998540
+
+ Performance counter stats for './rmajor_O0':
+
+     <not counted>      cpu_atom/cache-references/                                              (0.00%)
+           322,747      cpu_core/cache-references/                                            
+     <not counted>      cpu_atom/cache-misses/                                                  (0.00%)
+           208,396      cpu_core/cache-misses/                                                
+
+       0.008383518 seconds time elapsed
+
+       0.004712000 seconds user
+       0.003724000 seconds sys
+
+
+# Row major results (-O3)
+Row-major traversal time: 0.000522 seconds
+Ignore: 524415.998540
+
+ Performance counter stats for './rmajor_O3':
+
+           256,312      cpu_atom/cache-references/                                              (32.89%)
+           394,695      cpu_core/cache-references/                                              (67.11%)
+           188,807      cpu_atom/cache-misses/                                                  (32.89%)
+           257,064      cpu_core/cache-misses/                                                  (67.11%)
+
+       0.007868125 seconds time elapsed
+
+       0.002951000 seconds user
+       0.004891000 seconds sys
+
+
+# Results for N = 2048
+row_major_2048.c:21:27: optimized: loop vectorized using 32 byte vectors
+# Column major results (-O0)
+Column-major traversal time: 0.026326 seconds
+Ignore: 2097105.349518
+
+ Performance counter stats for './cmajor_O0':
+
+         1,616,995      cpu_atom/cache-references/                                              (12.86%)
+         5,426,233      cpu_core/cache-references/                                              (87.14%)
+         1,350,434      cpu_atom/cache-misses/                                                  (12.86%)
+         2,722,483      cpu_core/cache-misses/                                                  (87.14%)
+
+       0.052724898 seconds time elapsed
+
+       0.045576000 seconds user
+       0.006940000 seconds sys
+
+
+# Column major results (-O3)
+Column-major traversal time: 0.024830 seconds
+Ignore: 2097105.349518
+
+ Performance counter stats for './cmajor_O3':
+
+         1,580,872      cpu_atom/cache-references/                                              (13.53%)
+         5,469,540      cpu_core/cache-references/                                              (86.47%)
+         1,326,781      cpu_atom/cache-misses/                                                  (13.53%)
+         2,671,650      cpu_core/cache-misses/                                                  (86.47%)
+
+       0.050249666 seconds time elapsed
+
+       0.046101000 seconds user
+       0.003910000 seconds sys
+
+
+# Row major results (-O0)
+Row-major traversal time: 0.007554 seconds
+Ignore: 2097105.349518
+
+ Performance counter stats for './rmajor_O0':
+
+         1,008,738      cpu_atom/cache-references/                                              (21.03%)
+         1,329,718      cpu_core/cache-references/                                              (78.97%)
+           828,041      cpu_atom/cache-misses/                                                  (21.03%)
+           898,693      cpu_core/cache-misses/                                                  (78.97%)
+
+       0.033943978 seconds time elapsed
+
+       0.025855000 seconds user
+       0.007944000 seconds sys
+
+
+# Row major results (-O3)
+Row-major traversal time: 0.002454 seconds
+Ignore: 2097105.349518
+
+ Performance counter stats for './rmajor_O3':
+
+           857,313      cpu_atom/cache-references/                                              (16.17%)
+         1,283,564      cpu_core/cache-references/                                              (83.83%)
+           705,486      cpu_atom/cache-misses/                                                  (16.17%)
+         1,065,751      cpu_core/cache-misses/                                                  (83.83%)
+
+       0.026938397 seconds time elapsed
+
+       0.017902000 seconds user
+       0.008966000 seconds sys
+
+
+# Results for N = 4096
+row_major_4096.c:21:27: optimized: loop vectorized using 32 byte vectors
+# Column major results (-O0)
+Column-major traversal time: 0.166385 seconds
+Ignore: 8386732.607490
+
+ Performance counter stats for './cmajor_O0':
+
+        11,912,678      cpu_atom/cache-references/                                              (0.35%)
+        19,524,411      cpu_core/cache-references/                                              (99.65%)
+         6,985,070      cpu_atom/cache-misses/                                                  (0.35%)
+        16,449,665      cpu_core/cache-misses/                                                  (99.65%)
+
+       0.259450561 seconds time elapsed
+
+       0.229064000 seconds user
+       0.029858000 seconds sys
+
+
+# Column major results (-O3)
+Column-major traversal time: 0.170519 seconds
+Ignore: 8386732.607490
+
+ Performance counter stats for './cmajor_O3':
+
+         7,961,539      cpu_atom/cache-references/                                              (2.50%)
+        19,803,674      cpu_core/cache-references/                                              (97.50%)
+         6,651,148      cpu_atom/cache-misses/                                                  (2.50%)
+        17,063,620      cpu_core/cache-misses/                                                  (97.50%)
+
+       0.259578743 seconds time elapsed
+
+       0.228096000 seconds user
+       0.030967000 seconds sys
+
+
+# Row major results (-O0)
+Row-major traversal time: 0.031098 seconds
+Ignore: 8386732.607490
+
+ Performance counter stats for './rmajor_O0':
+
+         6,601,451      cpu_atom/cache-references/                                              (0.47%)
+         4,503,891      cpu_core/cache-references/                                              (99.53%)
+         3,363,304      cpu_atom/cache-misses/                                                  (0.47%)
+         3,112,097      cpu_core/cache-misses/                                                  (99.53%)
+
+       0.120575243 seconds time elapsed
+
+       0.097438000 seconds user
+       0.022845000 seconds sys
+
+
+# Row major results (-O3)
+Row-major traversal time: 0.009649 seconds
+Ignore: 8386732.607490
+
+ Performance counter stats for './rmajor_O3':
+
+         3,027,247      cpu_atom/cache-references/                                              (7.96%)
+         4,702,350      cpu_core/cache-references/                                              (92.04%)
+         2,527,525      cpu_atom/cache-misses/                                                  (7.96%)
+         4,253,846      cpu_core/cache-misses/                                                  (92.04%)
+
+       0.098698872 seconds time elapsed
+
+       0.069660000 seconds user
+       0.028853000 seconds sys
+
+
+# Results for N = 8192
+row_major_8192.c:21:27: optimized: loop vectorized using 32 byte vectors
+# Column major results (-O0)
+Column-major traversal time: 0.704267 seconds
+Ignore: 33551254.325232
+
+ Performance counter stats for './cmajor_O0':
+
+        34,446,801      cpu_atom/cache-references/                                              (0.59%)
+       102,998,146      cpu_core/cache-references/                                              (99.41%)
+        27,866,419      cpu_atom/cache-misses/                                                  (0.59%)
+        73,494,390      cpu_core/cache-misses/                                                  (99.41%)
+
+       1.070455754 seconds time elapsed
+
+       0.956736000 seconds user
+       0.110753000 seconds sys
+
+
+# Column major results (-O3)
+Column-major traversal time: 0.717117 seconds
+Ignore: 33551254.325232
+
+ Performance counter stats for './cmajor_O3':
+
+        32,785,512      cpu_atom/cache-references/                                              (2.11%)
+        87,209,931      cpu_core/cache-references/                                              (97.89%)
+        27,990,068      cpu_atom/cache-misses/                                                  (2.11%)
+        73,841,852      cpu_core/cache-misses/                                                  (97.89%)
+
+       1.077331242 seconds time elapsed
+
+       0.962053000 seconds user
+       0.112690000 seconds sys
+
+
+# Row major results (-O0)
+Row-major traversal time: 0.117478 seconds
+Ignore: 33551254.325231
+
+ Performance counter stats for './rmajor_O0':
+
+        15,031,349      cpu_atom/cache-references/                                              (0.94%)
+        18,028,206      cpu_core/cache-references/                                              (99.06%)
+        12,023,326      cpu_atom/cache-misses/                                                  (0.94%)
+        13,133,791      cpu_core/cache-misses/                                                  (99.06%)
+
+       0.474410277 seconds time elapsed
+
+       0.345657000 seconds user
+       0.127828000 seconds sys
+
+
+# Row major results (-O3)
+Row-major traversal time: 0.033699 seconds
+Ignore: 33551254.325231
+
+ Performance counter stats for './rmajor_O3':
+
+        11,770,832      cpu_atom/cache-references/                                              (2.04%)
+        18,080,712      cpu_core/cache-references/                                              (97.96%)
+         9,829,606      cpu_atom/cache-misses/                                                  (2.04%)
+        16,520,634      cpu_core/cache-misses/                                                  (97.96%)
+
+       0.378706435 seconds time elapsed
+
+       0.260947000 seconds user
+       0.116981000 seconds sys
+
+
